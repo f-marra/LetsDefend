@@ -8,6 +8,7 @@ A collection of step-by-step investigation write-ups for [Let's Defend](https://
 |-------|-------|---------|
 | SOC153 | Suspicious PowerShell Script Executed | True Positive |
 | SOC336 | Windows OLE Zero-Click RCE Exploitation (CVE-2025-21298) | True Positive |
+| SOC287 | Arbitrary File Read on Checkpoint Security Gateway (CVE-2024-24919) | True Positive |
 
 ## Disclaimer
 
